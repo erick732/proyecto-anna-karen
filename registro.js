@@ -1,4 +1,5 @@
-
+/*El REGISTRO JS hace que al moemnto de estar ingresando datos , si falta alguno o no pone alguno que este mal 
+manda una alerta que hace que lo vuelva a poner correctamente*/
 const formRegistro = document.getElementById('formRegistro');
 
 formRegistro.addEventListener('submit', function(event) {
