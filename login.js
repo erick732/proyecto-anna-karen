@@ -1,4 +1,6 @@
 /*ESTE CODIGO ES PARA ALGO JAJAS*/
+//en este login.js sirve para que los botones de redireccion y donde se guardan los datos de usuario funcionen, se usa localstorage para guardar los datos del usuario//
+
 const formLogin = document.getElementById('formLogin');
 
 formLogin.addEventListener('submit', function(event) {
