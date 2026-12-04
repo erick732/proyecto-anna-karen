@@ -1,113 +1,171 @@
 //esta parte funciona para que los usuarios puedan ver las imagenes de los libros que quieran "comprar" o "apartar"//
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bookstore - my page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <h1>Welcome to the school bookstore (buy everything)</h1>
+
+<div class="carrito">
+    <h2>My shopping cart</h2>
+
+    <div id="lista-carrito">
+        <p>Your cart is empty.</p>
+    </div>
+
+    <h3 id="total">Total: $0 pesos</h3>
+
+    <button id="vaciar-carrito">Empty cart</button>
+    <button id="finalizar-compra">Checkout</button>
+</div>
 <div class="contenedor-tarjetas">
 
-    <!-- TARJETA 1 -->
-    <section class="card">
-        <img src="https://libreriacienciaycultura.vercel.app/assets/img/aplicaciones_administracion.png" class="card-img-top" alt="Aplicaciones de administración">
-        <div class="card-body">
-            <h4 class="card-title">Aplicaciones</h4>
-            <p class="card-text">Información sobre aplicaciones administrativas.</p>
-            <a href="#" class="btn-solid theme-primary">Ver más</a>
-        </div>
-    </section>
+    <!-- CARD 1 -->
+<section class="card" data-price="250">
+    <img src="https://libreriacienciaycultura.vercel.app/assets/img/aplicaciones_administracion.png"
+         class="card-img-top" alt="Applications">
+         
 
-    <!-- TARJETA 2 -->
-    <section class="card">
-        <img src="https://libreriacienciaycultura.vercel.app/assets/img/conciencia_historica2.png" class="card-img-top" alt="Conciencia histórica">
-        <div class="card-body">
-            <h4 class="card-title">Conciencia histórica</h4>
-            <p class="card-text">Conoce más sobre historia.</p>
-            <a href="#" class="btn-solid theme-primary">Ver más</a>
-        </div>
-    </section>
+    <div class="card-body">
+        <h4 class="card-title">Applications</h4>
+        <p class="card-text">Information about administrative applications.</p>
+        <p class="precio">$250 pesos</p>
+        <button class="btn-agregar">Add to cart</button>
+    </div>
+</section>
 
-    <!-- TARJETA 3 -->
-    <section class="card">
-        <img src="https://libreriacienciaycultura.vercel.app/assets/img/estudios_literarios.png" class="card-img-top" alt="Estudios literarios">
-        <div class="card-body">
-            <h4 class="card-title">Estudios literarios</h4>
-            <p class="card-text">Consulta diferentes recursos literarios.</p>
-            <a href="#" class="btn-solid theme-primary">Ver más</a>
-        </div>
-    </section>
+    <!-- CARD 2 -->
+<section class="card" data-price="250">
+    <img src="https://libreriacienciaycultura.vercel.app/assets/img/conciencia_historica2.png"
+         class="card-img-top" alt="historical awareness">
+        
 
-    <!-- TARJETA 4 -->
-    <section class="card">
-        <img src="https://libreriacienciaycultura.vercel.app/assets/img/la_energia_tlal.png" class="card-img-top" alt="La energía">
-        <div class="card-body">
-            <h4 class="card-title">La energía</h4>
-            <p class="card-text">Encuentra información sobre la energía.</p>
-            <a href="#" class="btn-solid theme-primary">Ver más</a>
-        </div>
-    </section>
+    <div class="card-body">
+        <h4 class="card-title">historical awareness</h4>
+        <p class="card-text"></p>
+        <p class="precio">$250 pesos</p>
+        <button class="btn-agregar">Add to cart</button>
+    </div>
+</section>
 
-    <!-- TARJETA 5 -->
-    <section class="card">
-        <img src="https://libreriacienciaycultura.vercel.app/assets/img/materia_y_energia.png" class="card-img-top" alt="Materia y energía">
-        <div class="card-body">
-            <h4 class="card-title">Materia y energía</h4>
-            <p class="card-text">Aprende sobre la materia y sus propiedades.</p>
-            <a href="#" class="btn-solid theme-primary">Ver más</a>
-        </div>
-    </section>
+    <!-- CARD 3 -->
+   <section class="card" data-price="250">
+    <img src="https://libreriacienciaycultura.vercel.app/assets/img/estudios_literarios.png"
+         class="card-img-top" alt="literary studies">
 
-    <!-- TARJETA 6 -->
-    <section class="card">
-        <img src="https://libreriacienciaycultura.vercel.app/assets/img/movimiento_y_estabilidad.png" class="card-img-top" alt="Movimiento y estabilidad">
-        <div class="card-body">
-            <h4 class="card-title">Movimiento y estabilidad</h4>
-            <p class="card-text">Conoce los principios del movimiento.</p>
-            <a href="#" class="btn-solid theme-primary">Ver más</a>
-        </div>
-    </section>
+    <div class="card-body">
+        <h4 class="card-title">literary studies</h4>
+        <p class="card-text"></p>
+        <p class="precio">$250 pesos</p>
+        <button class="btn-agregar">Add to cart</button>
+    </div>
+</section>
 
-    <!-- TARJETA 7 -->
-    <section class="card">
-        <img src="https://libreriacienciaycultura.vercel.app/assets/img/TSM2.png" class="card-img-top" alt="TSM">
-        <div class="card-body">
-            <h4 class="card-title">TSM</h4>
-            <p class="card-text">Consulta el contenido de esta materia.</p>
-            <a href="#" class="btn-solid theme-primary">Ver más</a>
-        </div>
-    </section>
+    <!-- CARD 4 -->
+<section class="card" data-price="250">
+    <img src="https://libreriacienciaycultura.vercel.app/assets/img/la_energia_tlal.png"
+         class="card-img-top" alt="energy in life processes">
 
-    <!-- TARJETA 8 -->
-    <section class="card">
-        <img src="https://libreriacienciaycultura.vercel.app/assets/img/derecho_y_sociedad.png" class="card-img-top" alt="Derecho y sociedad">
-        <div class="card-body">
-            <h4 class="card-title">Derecho y sociedad</h4>
-            <p class="card-text">Aprende sobre las normas de la sociedad.</p>
-            <a href="#" class="btn-solid theme-primary">Ver más</a>
-        </div>
-    </section>
+    <div class="card-body">
+        <h4 class="card-title">energy in life processes</h4>
+        <p class="card-text"></p>
+        <p class="precio">$250 pesos</p>
+        <button class="btn-agregar">Add to cart</button>
+    </div>
+</section>
 
-    <!-- TARJETA 9 -->
-    <section class="card">
-        <img src="https://libreriacienciaycultura.vercel.app/assets/img/economia_publica.png" class="card-img-top" alt="Economía pública">
-        <div class="card-body">
-            <h4 class="card-title">Economía pública</h4>
-            <p class="card-text">Conoce más sobre economía.</p>
-            <a href="#" class="btn-solid theme-primary">Ver más</a>
-        </div>
-    </section>
+    <!-- CARD 5 -->
+ <section class="card" data-price="250">
+    <img src="https://libreriacienciaycultura.vercel.app/assets/img/materia_y_energia.png"
+         class="card-img-top" alt="matter and energy in organisms">
 
-    <!-- TARJETA 10 -->
+    <div class="card-body">
+        <h4 class="card-title">matter and energy in organisms</h4>
+        <p class="card-text"></p>
+        <p class="precio">$250 pesos</p>
+        <button class="btn-agregar">Add to cart</button>
+    </div>
+</section>
+
+    <!-- CARD 6 -->
+  <section class="card" data-price="250">
+    <img src="https://libreriacienciaycultura.vercel.app/assets/img/movimiento_y_estabilidad.png"
+         class="card-img-top" alt="motion and stability">
+
+    <div class="card-body">
+        <h4 class="card-title">motion and stability</h4>
+        <p class="card-text"></p>
+        <p class="precio">$250 pesos</p>
+        <button class="btn-agregar">Add to cart</button>
+    </div>
+</section>
+
+    <!-- CARD 7 -->
+<section class="card" data-price="250">
+    <img src="https://libreriacienciaycultura.vercel.app/assets/img/TSM2.png"
+         class="card-img-top" alt="selected topics in mathematics">
+
+    <div class="card-body">
+        <h4 class="card-title">selected topics in mathematics</h4>
+        <p class="card-text"></p>
+        <p class="precio">$250 pesos</p>
+        <button class="btn-agregar">Add to cart</button>
+    </div>
+</section>
+
+    <!-- CARD 8 -->
+<section class="card" data-price="250">
+    <img src="https://libreriacienciaycultura.vercel.app/assets/img/derecho_y_sociedad.png"
+         class="card-img-top" alt="law and society">
+
+    <div class="card-body">
+        <h4 class="card-title">law and society</h4>
+        <p class="card-text"></p>
+        <p class="precio">$250 pesos</p>
+        <button class="btn-agregar">Add to cart</button>
+    </div>
+</section>
+
+    <!-- CARD 9 -->
+  <section class="card" data-price="250">
+    <img src="https://libreriacienciaycultura.vercel.app/assets/img/economia_publica.png"
+         class="card-img-top" alt="social economics">
+
+    <div class="card-body">
+        <h4 class="card-title">social economics</h4>
+        <p class="card-text"></p>
+        <p class="precio">$250 pesos</p>
+        <button class="btn-agregar">Add to cart</button>
+    </div>
+</section>
+
+    <!-- CARD 10 -->
     <section class="card">
-        <img src="https://libreriacienciaycultura.vercel.app/assets/img/raices_etimologicas.png" class="card-img-top" alt="Raíces etimológicas">
+        <img src="https://libreriacienciaycultura.vercel.app/assets/img/raices_etimologicas.png"
+         class="card-img-top" alt="Etymological roots">
         <div class="card-body">
-            <h4 class="card-title">Raíces etimológicas</h4>
-            <p class="card-text">Selecciona la opción que prefieras:</p>
+            <h4 class="card-title">Etymological roots</h4>
+            <p class="card-text">Choose the option you prefer:</p>
 
             <div class="form-field">
                 <input type="radio" name="opcion" id="comprar" value="comprar">
-                <label for="comprar">Comprar</label>
+                <label for="comprar">Buy</label>
             </div>
 
             <div class="form-field">
                 <input type="radio" name="opcion" id="apartar" value="apartar">
-                <label for="apartar">Apartar</label>
+                <label for="apartar">Reserve</label>
             </div>
         </div>
     </section>
 
 </div>
+
+<script src="uno.js"></script>
+</body>
+</html>
